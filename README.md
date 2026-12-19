@@ -1,5 +1,7 @@
 # 2x2 Cube Blitz — optimal solver
 
+![2x2 Cube](docs/intro.png)
+
 Exact fewest-turns solver for the 2x2x2 Rubik's cube in one Python file
 (standard library only), built to the make.fun brief "2x2 Cube Blitz:
 Fastest Optimal Solver" and kept as a reusable asset. Built and verified
